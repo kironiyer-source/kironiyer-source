@@ -1,6 +1,6 @@
 # Kiron Neal Iyer
 
-AI-native strategy and operations, based in Los Angeles. Running most of my daily work in coop with Claude Code, gathering ongoing context along the way.
+Strategy and operations in Los Angeles, AI-native in how I work. I do most of my daily work with a terminal and Claude Code on the site nowadays - on top of a knowledge base that grows with every task.
 
 ## What I'm working on
 
