@@ -1,22 +1,15 @@
 # Kiron Neal Iyer
 
-Commercial operator in Berlin — strategic partnerships strategy & operations at a major label,
-with a formal mandate for AI operations and agentic infrastructure design.
+AI-native strategy and operations, based in Los Angeles. Running most of my daily work in coop with Claude Code, gathering ongoing context along the way.
 
-I build tools for the work I do and for the work I want to do next.
+## What I'm working on
 
-## Shipped
+**Friday AI** – I contribute to the [tryfriday.io](https://tryfriday.io) codebase.
 
-| Project | What it does |
-| --- | --- |
-| [claude-github-sync](https://github.com/kironiyer-source/claude-github-sync) | Two-repo backup system for Claude Code config + Obsidian vault; single-command cloud session bootstrap |
-| [cv-creator-skill](https://github.com/kironiyer-source/cv-creator-skill) | Eight-phase LLM-orchestrated CV workflow with contingency axes, XYZ evidence validation, audit gate, and LaTeX output |
-| [brainstorm-agent-team](https://github.com/kironiyer-source/brainstorm-agent-team) | Claude Code skill orchestrating 4 parallel creative personas + Realist evaluator across multi-round sessions; produces ranked synthesis doc with effort/impact/risk verdicts |
-| [brand-ci-pptx-skill](https://github.com/kironiyer-source/brand-ci-pptx-skill) | Claude Code skill template for building brand-specific PPTX skills — two-phase init from real templates, learns from draft-vs-final diffs |
+**My AI assistant setup** – custom skills, hooks and an Obsidian knowledge base, kept in two private repos that sync twice a week. Any cloud session can load them, so Claude knows my ongoing projects from any device.
 
-## In progress
+**A job monitor** – a Python pipeline that reads company job boards twice a week, filters for roles that fit and writes a digest into my notes.
 
-DSP FAQ Agent — retrieval-based expert agent for a music label's internal teams.
-Architecture documentation being prepared for public release.
+**My mother's therapy practice** – replacing her one-page site from 2015 with a 16-page Astro site, planned around what people search for. The full draft is built and launch comes next. Planned after that: a dashboard for the two of us, showing how the site and the practice are doing.
 
 [LinkedIn](https://www.linkedin.com/in/kiron-neal-iyer/) · [kiron.iyer@gmail.com](mailto:kiron.iyer@gmail.com)
